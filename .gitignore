@@ -1,0 +1,7 @@
+*.swp
+*.csr
+*.pem
+*.json
+*.kubeconfig
+
+encryption-config.yaml
